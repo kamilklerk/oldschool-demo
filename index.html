@@ -125,6 +125,21 @@
     .nav-social-link:hover { color: var(--text) !important; }
     .nav-social-link svg { width: 16px; height: 16px; fill: currentColor; display: block; }
 
+    .mobile-menu-close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.4rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0.5rem;
+      transition: color .2s;
+    }
+    .mobile-menu-close:hover { color: var(--text); }
+
     /* Mobile menu social row */
     .mobile-social { display: flex; gap: 2rem; align-items: center; }
     .mobile-social a { color: var(--muted); transition: color .2s; display: flex; }
@@ -1782,6 +1797,7 @@
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Zamknij menu">&#10005;</button>
     <a href="#journey" class="menu-link">Program</a>
     <a href="#opinie" class="menu-link">Opinie</a>
     <a href="#courses" class="menu-link">Kursy</a>
@@ -2741,6 +2757,14 @@
     const hamburgerBtn = document.getElementById('hamburgerBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     if (hamburgerBtn && mobileMenu) {
+      const mobileMenuClose = document.getElementById('mobileMenuClose');
+      if (mobileMenuClose) {
+        mobileMenuClose.addEventListener('click', () => {
+          hamburgerBtn.classList.remove('open');
+          mobileMenu.classList.remove('open');
+        });
+      }
+
       hamburgerBtn.addEventListener('click', () => {
         hamburgerBtn.classList.toggle('open');
         mobileMenu.classList.toggle('open');
