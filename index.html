@@ -1244,7 +1244,8 @@
     }
 
     .form-group input,
-    .form-group select {
+    .form-group select,
+    .form-group textarea {
       width: 100%;
       background: var(--bg);
       border: 1px solid var(--border-mid);
@@ -1257,7 +1258,8 @@
     }
 
     .form-group input:focus,
-    .form-group select:focus {
+    .form-group select:focus,
+    .form-group textarea:focus {
       outline: none;
       border-color: var(--red);
     }
@@ -2183,6 +2185,10 @@
                 <span id="wl-zgoda_email_tresc">Zgadzam się na otrzymywanie newslettera i informacji o naborach od Old School Szkoła DJ-ska na podany adres email.</span>
               </label>
             </div>
+            <div class="form-group" style="margin-top:1rem;">
+              <label for="wl-wiadomosc">Wiadomość <span style="color:var(--muted);font-weight:400;font-size:0.85em;">(opcjonalnie)</span></label>
+              <textarea id="wl-wiadomosc" name="wiadomosc" placeholder="Masz pytanie? Napisz tutaj..." rows="3" style="width:100%;box-sizing:border-box;resize:vertical;"></textarea>
+            </div>
             <button type="submit" class="btn-primary" style="width:100%;margin-top:1.5rem;text-align:center;">ZAPISZ SIĘ DO NEWSLETTERA</button>
           </form>
 
@@ -2207,6 +2213,7 @@
         var data = {
           imie: document.getElementById('wl-imie').value,
           email: document.getElementById('wl-email').value,
+          wiadomosc: document.getElementById('wl-wiadomosc') ? document.getElementById('wl-wiadomosc').value : '',
           telefon: '',
           zgoda_email: zgodaEl ? zgodaEl.checked : false,
           zgoda_email_tresc: zgodaTrescEl ? zgodaTrescEl.textContent.trim() : ''
