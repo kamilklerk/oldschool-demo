@@ -2210,6 +2210,7 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(data)
         }).then(function() {
+          if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Newsletter - zapis' });
           wlForm.style.display = 'none';
           document.getElementById('waitlist-success').style.display = 'block';
         }).catch(function() {
