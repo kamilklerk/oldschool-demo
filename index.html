@@ -393,7 +393,7 @@
     }
 
     .section-label {
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       font-weight: 600;
       letter-spacing: 0.18em;
       text-transform: uppercase;
@@ -2135,6 +2135,12 @@
                     <span id="zgoda_sms_tresc">Zgadzam się na kontakt telefoniczny i SMS w sprawie kursu.</span>
                   </label>
                 </div>
+                <div class="form-consent-group">
+                  <label class="consent-label">
+                    <input type="checkbox" name="zgoda_newsletter" id="zgoda_newsletter_kontakt" />
+                    <span id="zgoda_newsletter_tresc">Zgadzam się na otrzymywanie newslettera i informacji o naborach od Old School Szkola DJ-ska na podany adres email.</span>
+                  </label>
+                </div>
                 <button type="submit" class="form-submit">POPROŚ O KONTAKT</button>
                 <p class="form-disclaimer">Szczegółowe informacje o przetwarzaniu danych znajdziesz w <a href="privacy.html" target="_blank" style="color:var(--muted);text-decoration:underline;">Polityce prywatności</a>.<br>Wysłanie formularza jest bezpłatne i nie zobowiązuje do zakupu kursu.</p>
                 <p style="font-size:0.8rem;color:var(--muted);margin-top:0.75rem;line-height:1.6;">Odeślemy Cię do zapisów, jeśli zdecydujesz się dołączyć. Samo wysłanie formularza nie rezerwuje miejsca w grupie.</p>
@@ -2547,6 +2553,7 @@
       const utms = window._getUtmPayload ? window._getUtmPayload() : {};
       const zgodaEmailEl  = form.querySelector('#zgoda_email');
       const zgodaSmsEl    = form.querySelector('#zgoda_sms');
+      const zgodaNewsletterEl = form.querySelector('#zgoda_newsletter_kontakt');
       const zgodaEmailTxt = document.getElementById('zgoda_email_tresc')?.textContent || '';
       const zgodaSmsTxt   = document.getElementById('zgoda_sms_tresc')?.textContent   || '';
       const consentTs     = new Date().toISOString();
@@ -2565,6 +2572,8 @@
         zgoda_email_tresc:   zgodaEmailEl?.checked ? zgodaEmailTxt : '',
         zgoda_sms:           zgodaSmsEl?.checked ? 'tak' : 'nie',
         zgoda_sms_tresc:     zgodaSmsEl?.checked ? zgodaSmsTxt : '',
+        zgoda_newsletter:    zgodaNewsletterEl?.checked ? 'tak' : 'nie',
+        zgoda_newsletter_tresc: zgodaNewsletterEl?.checked ? (document.getElementById('zgoda_newsletter_tresc')?.textContent || '') : '',
         zgoda_timestamp:     consentTs,
       };
 
