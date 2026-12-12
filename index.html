@@ -2158,9 +2158,9 @@
     <div class="section-full">
       <div class="section-inner">
         <div style="max-width:540px;margin:0 auto;text-align:center;">
-          <p class="section-label" style="margin-bottom:1rem;">NASTĘPNY NABÓR</p>
+          <p class="section-label" style="margin-bottom:1rem;">NEWSLETTER</p>
           <h2 style="font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;letter-spacing:-0.02em;margin-bottom:0.75rem;">Brak miejsc? Żaden termin nie pasuje?</h2>
-          <p style="color:var(--muted);font-size:0.95rem;line-height:1.7;margin-bottom:2.5rem;">Zostaw kontakt - Otrzymasz informacje jeśli coś się zwolni lub o nowym naborze.</p>
+          <p style="color:var(--muted);font-size:0.95rem;line-height:1.7;margin-bottom:2.5rem;">Zapisz się do newslettera - jako pierwszy dowiesz się o nowych terminach i naborach.</p>
 
           <form id="waitlist-form" style="text-align:left;">
             <div class="form-group">
@@ -2171,18 +2171,19 @@
               <label for="wl-email">Email</label>
               <input type="email" id="wl-email" name="email" placeholder="twoj@email.pl" required style="width:100%;box-sizing:border-box;" />
             </div>
-            <div class="form-group" style="margin-top:1rem;">
-              <label for="wl-wiadomosc">Wiadomość <span style="color:var(--muted);font-size:0.8em;">(opcjonalnie)</span></label>
-              <textarea id="wl-wiadomosc" name="wiadomosc" placeholder="Np. interesuje mnie kurs weekendowy..." rows="3" style="width:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--border-mid);border-radius:4px;padding:0.75rem 1rem;color:var(--text);font-family:inherit;font-size:0.9rem;resize:vertical;"></textarea>
+            <div class="form-consent-group" style="margin-top:1rem;">
+              <label class="consent-label">
+                <input type="checkbox" name="zgoda_email" id="wl-zgoda_email" required />
+                <span id="wl-zgoda_email_tresc">Zgadzam się na otrzymywanie newslettera i informacji o naborach od Old School Szkoła DJ-ska na podany adres email.</span>
+              </label>
             </div>
-            <button type="submit" class="btn-primary" style="width:100%;margin-top:1.5rem;text-align:center;">ZAPISZ MNIE NA LISTĘ</button>
-
+            <button type="submit" class="btn-primary" style="width:100%;margin-top:1.5rem;text-align:center;">ZAPISZ SIĘ DO NEWSLETTERA</button>
           </form>
 
           <div id="waitlist-success" style="display:none;padding:2rem;background:var(--card);border:1px solid var(--border-mid);border-radius:6px;">
             <div style="font-size:1.5rem;margin-bottom:0.75rem;">&#10003;</div>
             <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:0.06em;margin-bottom:0.5rem;">JESTEŚ NA LIŚCIE!</h3>
-            <p style="color:var(--muted);font-size:0.9rem;">Damy znac jak tylko pojawi sie wolne miejsce.</p>
+            <p style="color:var(--muted);font-size:0.9rem;">Damy znać o nowym naborze i wolnych miejscach - bądź first to know.</p>
           </div>
         </div>
       </div>
@@ -2195,10 +2196,14 @@
       if (!wlForm) return;
       wlForm.addEventListener('submit', function(e) {
         e.preventDefault();
+        var zgodaEl = document.getElementById('wl-zgoda_email');
+        var zgodaTrescEl = document.getElementById('wl-zgoda_email_tresc');
         var data = {
           imie: document.getElementById('wl-imie').value,
           email: document.getElementById('wl-email').value,
-          wiadomosc: document.getElementById('wl-wiadomosc').value
+          telefon: '',
+          zgoda_email: zgodaEl ? zgodaEl.checked : false,
+          zgoda_email_tresc: zgodaTrescEl ? zgodaTrescEl.textContent.trim() : ''
         };
         fetch('https://hook.eu1.make.com/o52iwb4d04h78qo4v76btgjtl5qedosq', {
           method: 'POST',
