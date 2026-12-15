@@ -767,6 +767,9 @@
     #lead-form .form-group label .opt { color: #B5A790; font-weight: 400; text-transform: none; letter-spacing: 0; }
     #lead-form .consent-label { color: #CBBFAC; font-size: .85rem; line-height: 1.45; gap: .75rem; padding: .35rem 0; }
     #lead-form .consent-label input[type=checkbox] { width: 20px; height: 20px; margin-top: .05rem; }
+    #lead-form .form-consent-group.is-disabled { opacity: .5; }
+    #lead-form .form-consent-group.is-disabled .consent-label,
+    #lead-form .form-consent-group.is-disabled input { cursor: not-allowed; }
     #lead-form .form-disclaimer { color: #B5A790; font-size: .78rem; line-height: 1.5; }
     #lead-form .form-disclaimer a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
     #lead-form .form-error-msg { color: #EC9234; }
@@ -2141,9 +2144,9 @@
                     <span id="zgoda_sms_tresc">Chcę otrzymywać informacje handlowe dotyczące oferty OLDSCHOOL drogą telefoniczną i SMS.</span>
                   </label>
                 </div>
-                <div class="form-consent-group" id="zgoda_newsletter_wrap" hidden>
+                <div class="form-consent-group is-disabled" id="zgoda_newsletter_wrap">
                   <label class="consent-label">
-                    <input type="checkbox" name="zgoda_newsletter" id="zgoda_newsletter_kontakt" />
+                    <input type="checkbox" name="zgoda_newsletter" id="zgoda_newsletter_kontakt" disabled />
                     <span id="zgoda_newsletter_tresc">Chcę otrzymywać newsletter OLDSCHOOL, w tym informacje o kursach, wydarzeniach i ofertach, drogą e-mailową.</span>
                   </label>
                 </div>
@@ -2538,7 +2541,8 @@
       if (!em || !wrap || !cb) return;
       function sync() {
         var has = em.value.trim() !== '' && em.validity.valid;
-        wrap.hidden = !has;
+        cb.disabled = !has;
+        wrap.classList.toggle('is-disabled', !has);
         if (!has) cb.checked = false;
       }
       em.addEventListener('input', sync);
