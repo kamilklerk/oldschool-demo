@@ -761,6 +761,24 @@
       cursor: pointer;
     }
 
+    /* FORMULARZ LEADOWY - kontrast i czytelność na mobile */
+    #form-card-sub { color: #CBBFAC; }
+    #lead-form .form-group label { color: #CBBFAC; }
+    #lead-form .form-group label .opt { color: #B5A790; font-weight: 400; text-transform: none; letter-spacing: 0; }
+    #lead-form .consent-label { color: #CBBFAC; font-size: .85rem; line-height: 1.45; gap: .75rem; padding: .35rem 0; }
+    #lead-form .consent-label input[type=checkbox] { width: 20px; height: 20px; margin-top: .05rem; }
+    #lead-form .form-disclaimer { color: #B5A790; font-size: .78rem; line-height: 1.5; }
+    #lead-form .form-disclaimer a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    #lead-form .form-error-msg { color: #EC9234; }
+
+    /* NEWSLETTER - kontrast opisu i etykiet, offset pod stałą nawigację */
+    #newsletter { scroll-margin-top: 80px; }
+    #newsletter .nl-desc { color: #CBBFAC; }
+    #newsletter .form-group label { color: #CBBFAC; }
+    #newsletter .consent-label { color: #CBBFAC; font-size: .8rem; line-height: 1.5; }
+    #newsletter .nl-privacy { font-size: .78rem; line-height: 1.5; color: #B5A790; margin: .6rem 0 0 calc(14px + .6rem); }
+    #newsletter .nl-privacy a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+
     .opinie-cards {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1790,6 +1808,7 @@
       <li><a href="#opinie">Opinie</a></li>
       <li><a href="#courses">Kursy</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li><a href="#newsletter">Newsletter</a></li>
       <li class="nav-social-sep" aria-hidden="true"></li>
       <li class="nav-social-item"><a href="https://www.instagram.com/oldschool.dd/" target="_blank" rel="noopener" aria-label="Instagram" class="nav-social-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></li>
       <li class="nav-social-item"><a href="https://www.tiktok.com/@oldschool.djschool" target="_blank" rel="noopener" aria-label="TikTok" class="nav-social-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.52V6.76a4.85 4.85 0 01-1.03-.07z"/></svg></a></li>
@@ -1804,6 +1823,7 @@
     <a href="#opinie" class="menu-link">Opinie</a>
     <a href="#courses" class="menu-link">Kursy</a>
     <a href="#faq" class="menu-link">FAQ</a>
+    <a href="#newsletter" class="menu-link">Newsletter</a>
     <div class="mobile-social">
       <a href="https://www.instagram.com/oldschool.dd/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
       <a href="https://www.tiktok.com/@oldschool.djschool" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.19 8.19 0 004.79 1.52V6.76a4.85 4.85 0 01-1.03-.07z"/></svg></a>
@@ -2098,8 +2118,8 @@
 
           <div>
             <div class="form-card">
-              <div class="form-card-title" id="form-card-title">MASZ PYTANIA?</div>
-              <div class="form-card-sub" id="form-card-sub">Zostaw numer - oddzwonimy i odpowiemy na wszystko.</div>
+              <div class="form-card-title" id="form-card-title">CHCESZ DOŁĄCZYĆ DO OLDSCHOOL?</div>
+              <div class="form-card-sub" id="form-card-sub">Zostaw swój numer. Oddzwonimy, opowiemy Ci więcej o kursie i pomożemy wybrać odpowiednią grupę.</div>
 
               <form id="lead-form" onsubmit="handleSubmit(event)">
                 <div class="form-group">
@@ -2111,31 +2131,24 @@
                   <input type="tel" id="telefon" name="telefon" placeholder="+48 000 000 000" required />
                 </div>
                 <div class="form-group">
-                  <label for="email">E-mail <span style="color:var(--muted);font-size:0.8em;">(opcjonalnie)</span></label>
+                  <label for="email">E-mail <span class="opt">(opcjonalnie)</span></label>
                   <input type="email" id="email" name="email" placeholder="twoj@email.pl" />
                 </div>
 
                 <div class="form-consent-group">
                   <label class="consent-label">
-                    <input type="checkbox" name="zgoda_email" id="zgoda_email" required />
-                    <span id="zgoda_email_tresc">Chcę dostawać informacje o kursie na e-mail.</span>
+                    <input type="checkbox" name="zgoda_sms" id="zgoda_sms" />
+                    <span id="zgoda_sms_tresc">Chcę otrzymywać informacje handlowe dotyczące oferty OLDSCHOOL drogą telefoniczną i SMS.</span>
                   </label>
                 </div>
-                <div class="form-consent-group">
-                  <label class="consent-label">
-                    <input type="checkbox" name="zgoda_sms" id="zgoda_sms" required />
-                    <span id="zgoda_sms_tresc">Zgadzam się na kontakt telefoniczny i SMS w sprawie kursu.</span>
-                  </label>
-                </div>
-                <div class="form-consent-group">
+                <div class="form-consent-group" id="zgoda_newsletter_wrap" hidden>
                   <label class="consent-label">
                     <input type="checkbox" name="zgoda_newsletter" id="zgoda_newsletter_kontakt" />
-                    <span id="zgoda_newsletter_tresc">Zgadzam się na otrzymywanie newslettera i informacji o naborach od Old School Szkola DJ-ska na podany adres email.</span>
+                    <span id="zgoda_newsletter_tresc">Chcę otrzymywać newsletter OLDSCHOOL, w tym informacje o kursach, wydarzeniach i ofertach, drogą e-mailową.</span>
                   </label>
                 </div>
-                <button type="submit" class="form-submit">POPROŚ O KONTAKT</button>
-                <p class="form-disclaimer">Szczegółowe informacje o przetwarzaniu danych znajdziesz w <a href="privacy.html" target="_blank" style="color:var(--muted);text-decoration:underline;">Polityce prywatności</a>.<br>Wysłanie formularza jest bezpłatne i nie zobowiązuje do zakupu kursu.</p>
-                <p style="font-size:0.8rem;color:var(--muted);margin-top:0.75rem;line-height:1.6;">Odeślemy Cię do zapisów, jeśli zdecydujesz się dołączyć. Samo wysłanie formularza nie rezerwuje miejsca w grupie.</p>
+                <button type="submit" class="form-submit">CHCĘ DOŁĄCZYĆ</button>
+                <p class="form-disclaimer">Wysłanie formularza nie zobowiązuje do zakupu ani nie rezerwuje miejsca w grupie. <a href="privacy.html" target="_blank" rel="noopener">Polityka prywatności</a></p>
               </form>
 
               <div id="form-success">
@@ -2151,14 +2164,14 @@
     </div>
   </section>
 
-  <!-- WAITLIST -->
-  <section id="waitlist" style="background:var(--dark);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <!-- NEWSLETTER -->
+  <section id="newsletter" style="background:var(--dark);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
     <div class="section-full">
       <div class="section-inner">
         <div style="max-width:540px;margin:0 auto;text-align:center;">
           <p class="section-label" style="margin-bottom:1rem;">NEWSLETTER</p>
-          <h2 style="font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;letter-spacing:-0.02em;margin-bottom:0.75rem;">Brak miejsc? Żaden termin nie pasuje?</h2>
-          <p style="color:var(--muted);font-size:0.95rem;line-height:1.7;margin-bottom:2.5rem;">Zapisz się do newslettera - jako pierwszy dowiesz się o nowych terminach i naborach.</p>
+          <h2 style="font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;letter-spacing:-0.02em;margin-bottom:0.75rem;">DJ-ing od środka.</h2>
+          <p class="nl-desc" style="font-size:0.95rem;line-height:1.7;margin-bottom:2rem;">Praktyczna wiedza DJ-ska, selekcja muzyczna, kulisy branży oraz informacje o wydarzeniach i naborach, zanim pojawią się w social mediach.</p>
 
           <form id="waitlist-form" style="text-align:left;">
             <div class="form-group">
@@ -2172,20 +2185,17 @@
             <div class="form-consent-group" style="margin-top:1rem;">
               <label class="consent-label">
                 <input type="checkbox" name="zgoda_email" id="wl-zgoda_email" required />
-                <span id="wl-zgoda_email_tresc">Zgadzam się na otrzymywanie newslettera i informacji o naborach od Old School Szkoła DJ-ska na podany adres email.</span>
+                <span id="wl-zgoda_email_tresc">Zgadzam się na otrzymywanie newslettera OLDSCHOOL, w tym informacji handlowych i marketingowych dotyczących oferty szkoły, drogą e-mailową. Zgodę mogę wycofać w każdej chwili.</span>
               </label>
+              <p class="nl-privacy">Administratorem danych jest Kamil Klerk. Szczegóły w <a href="privacy.html" target="_blank" rel="noopener">Polityce prywatności</a>.</p>
             </div>
-            <div class="form-group" style="margin-top:1rem;">
-              <label for="wl-wiadomosc">Wiadomość <span style="color:var(--muted);font-weight:400;font-size:0.85em;">(opcjonalnie)</span></label>
-              <textarea id="wl-wiadomosc" name="wiadomosc" placeholder="Masz pytanie? Napisz tutaj..." rows="3" style="width:100%;box-sizing:border-box;resize:vertical;"></textarea>
-            </div>
-            <button type="submit" class="btn-primary" style="width:100%;margin-top:1.5rem;text-align:center;">ZAPISZ SIĘ DO NEWSLETTERA</button>
+            <button type="submit" class="btn-primary" style="width:100%;margin-top:1.5rem;text-align:center;">DOŁĄCZ DO NEWSLETTERA</button>
           </form>
 
           <div id="waitlist-success" style="display:none;padding:2rem;background:var(--card);border:1px solid var(--border-mid);border-radius:6px;">
             <div style="font-size:1.5rem;margin-bottom:0.75rem;">&#10003;</div>
-            <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:0.06em;margin-bottom:0.5rem;">JESTEŚ NA LIŚCIE!</h3>
-            <p style="color:var(--muted);font-size:0.9rem;">Damy znać o nowym naborze i wolnych miejscach - bądź first to know.</p>
+            <h3 style="font-size:1.1rem;font-weight:900;letter-spacing:0.06em;margin-bottom:0.5rem;">WITAMY W NEWSLETTERZE.</h3>
+            <p style="color:#CBBFAC;font-size:0.9rem;">Sprawdź skrzynkę - wysłaliśmy wiadomość powitalną.</p>
           </div>
         </div>
       </div>
@@ -2203,7 +2213,7 @@
         var data = {
           imie: document.getElementById('wl-imie').value,
           email: document.getElementById('wl-email').value,
-          wiadomosc: document.getElementById('wl-wiadomosc') ? document.getElementById('wl-wiadomosc').value : '',
+          wiadomosc: '',
           telefon: '',
           zgoda_email: zgodaEl ? zgodaEl.checked : false,
           zgoda_email_tresc: zgodaTrescEl ? zgodaTrescEl.textContent.trim() : ''
@@ -2520,6 +2530,22 @@
     })();
     // ═══════════════════════════════════════════════════════════════
 
+    // Zgoda newsletterowa dostępna tylko po podaniu adresu e-mail
+    (function() {
+      var em = document.getElementById('email');
+      var wrap = document.getElementById('zgoda_newsletter_wrap');
+      var cb = document.getElementById('zgoda_newsletter_kontakt');
+      if (!em || !wrap || !cb) return;
+      function sync() {
+        var has = em.value.trim() !== '' && em.validity.valid;
+        wrap.hidden = !has;
+        if (!has) cb.checked = false;
+      }
+      em.addEventListener('input', sync);
+      em.addEventListener('change', sync);
+      sync();
+    })();
+
         async function handleSubmit(e) {
       e.preventDefault();
       const form = e.target;
@@ -2531,46 +2557,63 @@
       // Walidacja - nie wysyłaj pustych zgłoszeń
       const imieVal = form.imie.value.trim();
       const telefonVal = form.telefon.value.trim();
+      const showFormError = function(msg) {
+        let el = form.querySelector('.form-error-msg');
+        if (!el) {
+          el = document.createElement('p');
+          el.className = 'form-error-msg';
+          el.style.cssText = 'font-size:0.85rem;margin-top:0.75rem;text-align:center;';
+          btn.insertAdjacentElement('afterend', el);
+        }
+        el.textContent = msg;
+      };
       if (!imieVal || !telefonVal) {
-        alert('Wypełnij imię i numer telefonu.');
+        showFormError('Wypełnij imię i numer telefonu.');
         return;
       }
-
-      // Walidacja - wymagana co najmniej jedna zgoda marketingowa
-      const emailChecked = form.querySelector('#zgoda_email').checked;
-      const smsChecked   = form.querySelector('#zgoda_sms').checked;
-      if (!emailChecked && !smsChecked) {
-        alert('Zaznacz zgodę na kontakt - bez niej nie możemy się z Tobą odezwać.');
+      const phoneDigits = telefonVal.replace(/[\s\-()]/g, '').replace(/^\+/, '');
+      if (!/^\d{9,15}$/.test(phoneDigits)) {
+        showFormError('Podaj poprawny numer telefonu.');
         return;
       }
+      const emailVal = form.email.value.trim();
+      if (emailVal && !form.email.validity.valid) {
+        showFormError('Podaj poprawny adres e-mail albo zostaw to pole puste.');
+        return;
+      }
+      const prevErr = form.querySelector('.form-error-msg');
+      if (prevErr) prevErr.textContent = '';
+      // Zgody marketingowe są dobrowolne - nie blokują wysyłki formularza
 
       btn.textContent = 'Wysyłam...';
       btn.disabled = true;
 
       const utms = window._getUtmPayload ? window._getUtmPayload() : {};
-      const zgodaEmailEl  = form.querySelector('#zgoda_email');
       const zgodaSmsEl    = form.querySelector('#zgoda_sms');
       const zgodaNewsletterEl = form.querySelector('#zgoda_newsletter_kontakt');
-      const zgodaEmailTxt = document.getElementById('zgoda_email_tresc')?.textContent || '';
       const zgodaSmsTxt   = document.getElementById('zgoda_sms_tresc')?.textContent   || '';
+      const zgodaNlTxt    = document.getElementById('zgoda_newsletter_tresc')?.textContent || '';
+      // Zgoda newsletterowa liczy się tylko przy podanym adresie e-mail
+      const nlOk = !!(emailVal && zgodaNewsletterEl?.checked);
       const consentTs     = new Date().toISOString();
 
       const data = {
         imie:            form.imie.value.trim(),
         telefon:         form.telefon.value.trim(),
-        email:           form.email.value.trim(),
+        email:           emailVal,
         utm_source_lt:   utms.utm_source_lt   || '',
         utm_medium_lt:   utms.utm_medium_lt   || '',
         utm_campaign_lt: utms.utm_campaign_lt || '',
         utm_source_ft:   utms.utm_source_ft   || '',
         utm_medium_ft:   utms.utm_medium_ft   || '',
         utm_campaign_ft: utms.utm_campaign_ft || '',
-        zgoda_email:         zgodaEmailEl?.checked ? 'tak' : 'nie',
-        zgoda_email_tresc:   zgodaEmailEl?.checked ? zgodaEmailTxt : '',
+        // zgoda_email = zgoda na marketing e-mail (obecnie tożsama z newsletterem; klucz zachowany dla Make/arkusza)
+        zgoda_email:         nlOk ? 'tak' : 'nie',
+        zgoda_email_tresc:   nlOk ? zgodaNlTxt : '',
         zgoda_sms:           zgodaSmsEl?.checked ? 'tak' : 'nie',
         zgoda_sms_tresc:     zgodaSmsEl?.checked ? zgodaSmsTxt : '',
-        zgoda_newsletter:    zgodaNewsletterEl?.checked ? 'tak' : 'nie',
-        zgoda_newsletter_tresc: zgodaNewsletterEl?.checked ? (document.getElementById('zgoda_newsletter_tresc')?.textContent || '') : '',
+        zgoda_newsletter:    nlOk ? 'tak' : 'nie',
+        zgoda_newsletter_tresc: nlOk ? zgodaNlTxt : '',
         zgoda_timestamp:     consentTs,
       };
 
@@ -2625,7 +2668,7 @@
         var s = document.getElementById('form-card-sub'); if(s) s.style.display='none';
       } else {
         // Przywróć formularz z danymi, pokaż błąd
-        btn.textContent = 'WYŚLIJ';
+        btn.textContent = 'CHCĘ DOŁĄCZYĆ';
         btn.disabled = false;
 
         let errEl = form.querySelector('.form-error-msg');
