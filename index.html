@@ -767,6 +767,16 @@
     #lead-form .form-group label .opt { color: #B5A790; font-weight: 400; text-transform: none; letter-spacing: 0; }
     #lead-form .consent-label { color: #CBBFAC; font-size: .85rem; line-height: 1.45; gap: .75rem; padding: .35rem 0; }
     #lead-form .consent-label input[type=checkbox] { width: 20px; height: 20px; margin-top: .05rem; }
+    #lead-form .form-msg { margin: 0 0 1rem; }
+    #lead-form .form-msg summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .5rem 0; color: #CBBFAC; font-size: .68rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    #lead-form .form-msg summary::-webkit-details-marker { display: none; }
+    #lead-form .form-msg summary::after { content: '+'; font-size: 1.2rem; font-weight: 400; line-height: 1; color: var(--red-bright); }
+    #lead-form .form-msg[open] summary::after { content: '\2212'; }
+    #lead-form .form-msg summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    #lead-form .form-msg summary .opt { color: #B5A790; font-weight: 400; text-transform: none; letter-spacing: 0; }
+    #lead-form .form-msg .form-group { margin: .25rem 0 0; }
+    #lead-form .form-msg textarea { resize: vertical; min-height: 5.5rem; }
+    #lead-form .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     #lead-form .form-consent-group.is-disabled { opacity: .5; }
     #lead-form .form-consent-group.is-disabled .consent-label,
     #lead-form .form-consent-group.is-disabled input { cursor: not-allowed; }
@@ -2138,6 +2148,14 @@
                   <input type="email" id="email" name="email" placeholder="twoj@email.pl" />
                 </div>
 
+                <details class="form-msg" id="form-msg-details">
+                  <summary><span>Zadaj pytanie <span class="opt">(opcjonalnie)</span></span></summary>
+                  <div class="form-group">
+                    <label for="wiadomosc" class="sr-only">Twoje pytanie</label>
+                    <textarea id="wiadomosc" name="wiadomosc" rows="3" maxlength="1000" placeholder="Np. o terminy, cenę, wybór grupy..."></textarea>
+                  </div>
+                </details>
+
                 <div class="form-consent-group">
                   <label class="consent-label">
                     <input type="checkbox" name="zgoda_sms" id="zgoda_sms" />
@@ -2605,6 +2623,7 @@
         imie:            form.imie.value.trim(),
         telefon:         form.telefon.value.trim(),
         email:           emailVal,
+        wiadomosc:       (form.wiadomosc ? form.wiadomosc.value.trim() : ''),
         utm_source_lt:   utms.utm_source_lt   || '',
         utm_medium_lt:   utms.utm_medium_lt   || '',
         utm_campaign_lt: utms.utm_campaign_lt || '',
