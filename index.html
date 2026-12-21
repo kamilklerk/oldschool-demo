@@ -1813,7 +1813,8 @@
       padding: 0.55rem 1rem; line-height: 1.35; text-decoration: none; display: block;
     }
     .promo-strip b { background: #fff; color: var(--red); padding: 0.05rem 0.4rem; border-radius: 3px; margin: 0 0.15rem; }
-    html.promo-on { scroll-padding-top: 112px; }
+    /* Offset tylko dla kotwic sekcji (pasek XMAS je zaslania). NIE ruszac hero ani photo-caption - snap scroll liczy ich pozycje. */
+    html.promo-on section[id]:not(#hero) { scroll-margin-top: 46px; }
     .promo-card {
       border: 1px solid var(--red); border-radius: 6px; padding: 1rem 1.25rem; margin: 0 0 1.25rem;
       background: rgba(214,88,42,0.12);
