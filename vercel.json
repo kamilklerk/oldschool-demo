@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/index-new.html", "destination": "/", "permanent": false },
+    { "source": "/index-new", "destination": "/", "permanent": false },
+    { "source": "/wariant-b.html", "destination": "/", "permanent": false },
+    { "source": "/wariant-b", "destination": "/", "permanent": false }
+  ]
+}
