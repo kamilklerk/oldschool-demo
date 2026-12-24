@@ -2567,7 +2567,7 @@
       var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign'];
       var FT = 'utm_ft_';
       var LT = 'utm_lt_';
-      var PIXEL_ID = '733792335708657';
+      var PIXEL_ID = '1357358449164736';
       var pixelInitialized = false;
 
       // ── Sprawdź cookie CookieYes ────────────────────────────────
@@ -2587,7 +2587,6 @@
         try {
           if (typeof fbq === 'undefined') return;
           fbq('init', PIXEL_ID);
-          fbq('init', '1357358449164736');
           fbq('track', 'PageView');
           pixelInitialized = true;
         } catch (_) {}
