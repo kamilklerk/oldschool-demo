@@ -1,0 +1,15 @@
+# Pliki, które nie mogą być publikowane na stronie (Vercel)
+deploy.sh
+*.sh
+.DS_Store
+**/.DS_Store
+.gitignore
+.vercelignore
+README*
+*.md
+.env
+.env.*
+*.sql
+*.csv
+*.bak
+*.zip

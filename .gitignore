@@ -1,0 +1,39 @@
+# System
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Sekrety i konfiguracja lokalna (nigdy nie commitować)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# Dane osobowe, eksporty i backupy (leady, bazy, arkusze)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sql
+*.sqlite
+*.db
+*.dump
+*.bak
+*.backup
+*.zip
+*.tar.gz
+backup*/
+exports/
+leady*/
+*.log
+logs/
+
+# Narzędzia
+.vercel
+node_modules/
+.idea/
+.vscode/
